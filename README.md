@@ -1,6 +1,6 @@
 # 阅片搭子发布页
 
-面向用户的独立静态官网，正式地址为 https://www.yuepiandazi.com.cn/ 。网页版入口指向 https://yingxiang-agent-lab.robusttetra9.chatgpt.site/workbench 。
+面向用户的独立静态官网，正式地址为 https://www.yuepiandazi.com.cn/ 。网页版入口指向 https://yuepiandazi.com.cn/workbench 。
 
 本地预览可在仓库根目录运行 `python3 -m http.server 8000`，然后访问 http://localhost:8000 。Vercel 选择 Other，本项目无依赖、无构建命令，输出目录为仓库根目录。
 
