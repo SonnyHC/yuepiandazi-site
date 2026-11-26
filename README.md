@@ -9,4 +9,4 @@
 | 下载macOS版 | Apple 芯片，DMG | [下载macOS版](https://github.com/SonnyHC/yuepiandazi-site/releases/latest/download/YuepianDazi-macOS-arm64.dmg) |
 | 下载windows版 | Windows x64，EXE | [下载windows版](https://github.com/SonnyHC/yuepiandazi-site/releases/latest/download/YuepianDazi-Windows-x64.exe) |
 
-[按钮链接代码](homepage-buttons.html)可直接放入现有首页的按钮区，沿用原站样式。[版本清单](releases.json)记录已发布的安装包。
+[首页补丁](homepage-downloads.patch)在原工作台入口下加入两个按钮，复用首页现有样式。Vercel 使用固定提交中的补丁，随后执行原项目的构建命令。[版本清单](releases.json)记录已发布的安装包。
