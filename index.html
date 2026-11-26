@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10242a">
+  <meta name="description" content="阅片搭子是面向教学与科研的普通 X 光辅助阅片工作台。下载桌面版或打开网页版，查看平片、复核所见并导出报告草稿。">
+  <link rel="canonical" href="https://www.yuepiandazi.com.cn/">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./site.js" defer></script>
+  <title>阅片搭子 · 桌面版下载与网页版入口</title>
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="mast wrap">
+    <a class="brand" href="#main"><img alt="" width="34" height="34" src="./assets/favicon.svg">阅片搭子</a>
+    <nav aria-label="主导航">
+      <a class="nav-work" href="#workbench">工作台</a>
+      <a href="#download">桌面下载</a>
+      <a class="nav-web" href="https://yingxiang-agent-lab.robusttetra9.chatgpt.site/workbench">网页版</a>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="hero wrap">
+      <div class="hero-copy">
+        <h1>普通 X 光<br>阅片工作台<span class="heading-stop">。</span></h1>
+        <p>从公开教学影像或自己的平片出发，核对检查部位，与 AI 讨论影像所见，整理可编辑的报告草稿。</p>
+        <div class="actions">
+          <a class="button primary" href="#download">查看桌面版</a>
+          <a class="button secondary" href="https://yingxiang-agent-lab.robusttetra9.chatgpt.site/workbench">打开网页版</a>
+        </div>
+      </div>
+      <figure class="film">
+        <div class="film-surface">
+          <img id="film-image" class="film-image" src="./assets/chest-pa.jpg" width="1929" height="2207" alt="公开胸部后前位 X 光片" fetchpriority="high">
+          <span class="corner corner-tl" aria-hidden="true"></span><span class="corner corner-tr" aria-hidden="true"></span>
+          <span class="corner corner-bl" aria-hidden="true"></span><span class="corner corner-br" aria-hidden="true"></span>
+        </div>
+        <figcaption>
+          <span class="film-label" id="film-label" aria-live="polite">胸部后前位</span>
+          <div class="film-selector" aria-label="切换公开教学影像">
+            <a class="film-option" href="./assets/chest-pa.jpg" data-title="胸部后前位" data-alt="公开胸部后前位 X 光片" data-source="https://commons.wikimedia.org/wiki/File:Normal_posteroanterior_(PA)_chest_radiograph_(X-ray).jpg" aria-current="true">胸部</a>
+            <a class="film-option" href="./assets/knee-lateral.jpg" data-title="右膝侧位" data-alt="公开右膝侧位 X 光片" data-source="https://commons.wikimedia.org/wiki/File:X-ray_of_a_normal_knee_by_lateral_projection.jpg">膝关节</a>
+            <a class="film-option" href="./assets/pelvis-ap.jpg" data-title="骨盆正位" data-alt="公开骨盆正位 X 光片" data-source="https://commons.wikimedia.org/wiki/File:X-ray_of_the_pelvis_of_a_22_months_old_male_-_anteroposterior.jpg">骨盆</a>
+          </div>
+        </figcaption>
+      </figure>
+    </div>
+    <div class="film-credit wrap"><span>公开教学影像</span><a id="film-credit" href="https://commons.wikimedia.org/wiki/File:Normal_posteroanterior_(PA)_chest_radiograph_(X-ray).jpg">Mikael Häggström / Wikimedia Commons</a><a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></div>
+    <section class="workflow" id="workbench">
+      <div class="wrap workflow-grid">
+        <div>
+          <h2>工作台里，<br>怎样读一张片？</h2>
+          <dl class="steps">
+            <div><dt>准备影像</dt><dd>载入同次检查的平片或支持的 DICOM，在本地查看、放大和遮盖隐私信息。</dd></div>
+            <div><dt>核对与讨论</dt><dd>提交后由模型核对部位并整理所见，可围绕同一组影像继续追问。</dd></div>
+            <div><dt>编辑与导出</dt><dd>逐项核实草稿，修改影像所见、意见和局限，导出 PDF 或完整 TXT 记录。</dd></div>
+          </dl>
+        </div>
+        <figure class="work-shot">
+          <a href="./assets/desktop-workbench.png" aria-label="查看桌面工作台原尺寸截图">
+            <img src="./assets/desktop-workbench.png" width="1400" height="940" alt="阅片搭子桌面工作台载入公开胸片后的影像、资料和结果界面" loading="lazy">
+          </a>
+          <figcaption>桌面工作台截图<a href="./assets/workbench.png">查看放大预览截图</a></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section id="download" class="downloads">
+      <div class="wrap download-grid">
+        <div class="download-intro">
+          <h2>选择你的版本</h2>
+          <p>桌面版安装后即可使用。模型服务由项目团队提供，无需自行填写 API Key。</p>
+          <p id="release-version" hidden></p>
+        </div>
+        <div class="channels">
+          <article class="channel">
+            <span class="platform-mark windows-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            <div><h3>Windows</h3><p>适用于 Windows 电脑</p></div>
+            <div class="channel-links" data-platform="windows"><span>待发布</span></div>
+          </article>
+          <article class="channel">
+            <span class="platform-mark mac-mark" aria-hidden="true">⌘</span>
+            <div><h3>macOS</h3><p>适用于 Mac 电脑</p></div>
+            <div class="channel-links" data-platform="macos"><span>待发布</span></div>
+          </article>
+          <article class="channel">
+            <span class="platform-mark globe-mark" aria-hidden="true">◎</span>
+            <div><h3>网页版</h3><p>使用现有账号登录</p></div>
+            <div class="channel-links"><a href="https://yingxiang-agent-lab.robusttetra9.chatgpt.site/workbench">进入工作台</a></div>
+          </article>
+          <p class="manifest-error" id="manifest-error" role="status" hidden>版本信息暂未加载，请刷新后查看。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="foot wrap"><a class="brand" href="#main"><img src="./assets/favicon.svg" alt="" width="28" height="28">阅片搭子</a><span>普通 X 光教学与科研辅助阅片工具</span></footer>
+</body>
+</html>
