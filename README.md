@@ -1,4 +1,10 @@
-# 阅片搭子桌面版发布
+# 阅片搭子官网与桌面版发布
+
+这里保存原官网的 Next.js 源码，包含首页、登录、工作台和服务端 API。工作台同步自 [SonnyHC/yingxiang-agent 的 0cd4838](https://github.com/SonnyHC/yingxiang-agent/commit/0cd4838d24bdc23390a28cc44d4aedf8c3aa2020)，使用应用仓库的 `scripts/export-next-site.py` 生成。桌面端代码保留在应用仓库。
+
+使用 Node.js 22.13 或以上版本，运行 `npm ci` 和 `npm run build`，再运行 `npm start`。开发时运行 `npm run dev`。登录及模型配置由服务端环境变量提供。生产发布使用本仓库的 Git 提交快照，在原 Vercel 项目 `yingxiang-agent-main` 构建，域名为 `www.yuepiandazi.com.cn` 和 `yuepiandazi.com.cn`。原项目的 Git 自动部署源另有配置，推送本仓库后需单独部署并核对线上版本。
+
+## 桌面版下载
 
 [阅片搭子原网页版](https://www.yuepiandazi.com.cn/)提供普通 X 光教学与辅助复核。Windows 和 macOS 安装包发布在本仓库的 [GitHub Releases](https://github.com/SonnyHC/yuepiandazi-site/releases)。
 
@@ -9,4 +15,4 @@
 | 下载macOS版 | Apple 芯片，DMG | [下载macOS版](https://github.com/SonnyHC/yuepiandazi-site/releases/latest/download/YuepianDazi-macOS-arm64.dmg) |
 | 下载windows版 | Windows x64，EXE | [下载windows版](https://github.com/SonnyHC/yuepiandazi-site/releases/latest/download/YuepianDazi-Windows-x64.exe) |
 
-[首页补丁](homepage-downloads.patch)在原工作台入口下加入两个按钮，复用首页现有样式。Vercel 使用固定提交中的补丁，随后执行原项目的构建命令。[版本清单](releases.json)记录已发布的安装包。
+[首页补丁](homepage-downloads.patch)在原工作台入口下加入两个按钮，复用首页现有样式。源码已包含这两个按钮，构建时无需另行下载补丁。[版本清单](releases.json)记录已发布的安装包。
