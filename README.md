@@ -8,11 +8,11 @@
 
 [阅片搭子原网页版](https://www.yuepiandazi.com.cn/)提供普通 X 光教学与辅助复核。Windows 和 macOS 安装包发布在本仓库的 [GitHub Releases](https://github.com/SonnyHC/yuepiandazi-site/releases)。
 
-原首页在「进入阅片工作台」下方显示两个下载按钮。按钮使用固定地址，发布新版本时继续使用相同的附件名，并把对应版本设为 Latest。
+首页在「进入阅片工作台」下方提供两个下载按钮，直接指向本次发布的安装包。发布时同步更新首页、首页补丁和版本清单，并在 GitHub Releases 中将该版设为 Latest，供已收藏通用下载地址的用户使用。
 
-| 首页按钮 | 安装包 | 固定下载地址 |
+| 首页按钮 | 安装包 | 0.1.2 下载地址 |
 | --- | --- | --- |
-| 下载macOS版 | Apple 芯片，DMG | [下载macOS版](https://github.com/SonnyHC/yuepiandazi-site/releases/latest/download/YuepianDazi-macOS-arm64.dmg) |
-| 下载windows版 | Windows x64，EXE | [下载windows版](https://github.com/SonnyHC/yuepiandazi-site/releases/latest/download/YuepianDazi-Windows-x64.exe) |
+| 下载macOS版 | Apple 芯片，DMG | [下载macOS版](https://github.com/SonnyHC/yuepiandazi-site/releases/download/desktop-v0.1.2/YuepianDazi-macOS-arm64.dmg) |
+| 下载windows版 | Windows x64，EXE | [下载windows版](https://github.com/SonnyHC/yuepiandazi-site/releases/download/desktop-v0.1.2/YuepianDazi-Windows-x64.exe) |
 
 [首页补丁](homepage-downloads.patch)在原工作台入口下加入两个按钮，复用首页现有样式。源码已包含这两个按钮，构建时无需另行下载补丁。[版本清单](releases.json)记录已发布的安装包。
