@@ -1,6 +1,6 @@
 # 阅片搭子官网与桌面版发布
 
-这里保存原官网的 Next.js 源码，包含首页、工作台和服务端 API。工作台同步自 [SonnyHC/yingxiang-agent 的 a8562ca](https://github.com/SonnyHC/yingxiang-agent/commit/a8562cacbf8c4b076dceb813913770c047fc8e8a)，使用应用仓库的 `scripts/export-next-site.py` 生成。桌面端代码保留在应用仓库。
+这里保存原官网的 Next.js 源码，包含首页、工作台和服务端 API。工作台同步自 [SonnyHC/yingxiang-agent 的 cd0966f](https://github.com/SonnyHC/yingxiang-agent/commit/cd0966f18b8fef6e11a6c974e7588e3bace49350)，使用应用仓库的 `scripts/export-next-site.py` 生成。桌面端代码保留在应用仓库。
 
 使用 Node.js 22.13 或以上版本，运行 `npm ci` 和 `npm run build`，再运行 `npm start`。开发时运行 `npm run dev`。访客可直接进入工作台，点击发送即上传当前资料并开始分析。模型配置由服务端环境变量提供。生产发布使用本仓库的 Git 提交快照，在原 Vercel 项目 `yingxiang-agent-main` 构建，域名为 `www.yuepiandazi.com.cn` 和 `yuepiandazi.com.cn`。原项目的 Git 自动部署源另有配置，推送本仓库后需单独部署并核对线上版本。
 
