@@ -21,21 +21,13 @@ index b8b6218..22fc8de 100644
  .startButton {
    position: relative;
 diff --git a/app/page.tsx b/app/page.tsx
-index 7cb5595..6d9d134 100644
 --- a/app/page.tsx
 +++ b/app/page.tsx
-@@ -3,7 +3,7 @@
- import { useEffect, useRef, useState, type MouseEvent as ReactMouseEvent } from "react";
+@@ -4,2 +4,3 @@
  import Link from "next/link";
++import { Download } from "lucide-react";
  import dynamic from "next/dynamic";
--import { ArrowRight, LoaderCircle, ScanLine } from "lucide-react";
-+import { ArrowRight, Download, LoaderCircle, ScanLine } from "lucide-react";
- import LoginForm from "@/components/login-form";
- import styles from "./landing.module.css";
- 
-@@ -238,6 +238,14 @@ export default function LandingPage() {
-                 {checkingSession ? <LoaderCircle size={18} className={styles.sessionSpinner} /> : <ArrowRight size={18} />}
-               </span>
+@@ -181,2 +182,10 @@
              </Link>
 +            <div className={styles.downloadLinks}>
 +              <a className={styles.motionToggle} href="https://github.com/SonnyHC/yuepiandazi-site/releases/latest/download/YuepianDazi-macOS-arm64.dmg" title="macOS · Apple 芯片">
@@ -46,5 +38,3 @@ index 7cb5595..6d9d134 100644
 +              </a>
 +            </div>
            </div>
-         </main>
- 
