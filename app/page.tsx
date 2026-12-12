@@ -183,10 +183,10 @@ export default function LandingPage() {
               </span>
             </Link>
             <div className={styles.downloadLinks}>
-              <a className={styles.motionToggle} href="https://github.com/SonnyHC/yuepiandazi-site/releases/download/desktop-v0.1.2/YuepianDazi-macOS-arm64.dmg" title="0.1.2 · macOS · Apple 芯片">
+              <a className={styles.motionToggle} href="https://github.com/SonnyHC/yuepiandazi-site/releases/download/desktop-v0.1.4/YuepianDazi-macOS-arm64.dmg" title="0.1.4 · macOS · Apple 芯片">
                 <Download size={15} aria-hidden="true" />下载macOS版
               </a>
-              <a className={styles.motionToggle} href="https://github.com/SonnyHC/yuepiandazi-site/releases/download/desktop-v0.1.2/YuepianDazi-Windows-x64.exe" title="0.1.2 · Windows · x64">
+              <a className={styles.motionToggle} href="https://github.com/SonnyHC/yuepiandazi-site/releases/download/desktop-v0.1.4/YuepianDazi-Windows-x64.exe" title="0.1.4 · Windows · x64">
                 <Download size={15} aria-hidden="true" />下载windows版
               </a>
             </div>

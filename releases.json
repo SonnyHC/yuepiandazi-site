@@ -1,21 +1,21 @@
 {
-  "version": "0.1.2",
-  "tag": "desktop-v0.1.2",
+  "version": "0.1.4",
+  "tag": "desktop-v0.1.4",
   "platforms": {
     "windows": [
       {
         "label": "下载 Windows x64 安装包",
-        "url": "https://github.com/SonnyHC/yuepiandazi-site/releases/download/desktop-v0.1.2/YuepianDazi-Windows-x64.exe",
-        "bytes": 45513521,
-        "sha256": "8b12f27c06492a2ef197bb4b78f483c397c4145de26ea0a5e54115ac1b468334"
+        "url": "https://github.com/SonnyHC/yuepiandazi-site/releases/download/desktop-v0.1.4/YuepianDazi-Windows-x64.exe",
+        "bytes": 45516877,
+        "sha256": "3456e5fae8c3cca53cf6fe78d9cd4c4ad96783ce5667fb0c6143c5b811c24038"
       }
     ],
     "macos": [
       {
         "label": "下载 macOS Apple 芯片版",
-        "url": "https://github.com/SonnyHC/yuepiandazi-site/releases/download/desktop-v0.1.2/YuepianDazi-macOS-arm64.dmg",
-        "bytes": 62287458,
-        "sha256": "f908c5f541b92350d33e09398394440f00c3d8fcce440e50d1d17a9b61a62fc4"
+        "url": "https://github.com/SonnyHC/yuepiandazi-site/releases/download/desktop-v0.1.4/YuepianDazi-macOS-arm64.dmg",
+        "bytes": 62293778,
+        "sha256": "6bbd1c336b08cca9de1302233739a899e4060c59d40169830462221918ab8c08"
       }
     ]
   }
